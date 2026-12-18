@@ -12,7 +12,7 @@ COPY frontend ./frontend
 # Use relative API URLs so the same image works on any deployment hostname.
 RUN VITE_API_URL= pnpm --filter frontend build
 
-FROM python:3.14
+FROM python:3.15
 
 ENV PYTHONUNBUFFERED=1
 
